@@ -1,0 +1,35 @@
+{
+  "name": "news-portal-with-puppeteer-and-lighthouse-performance-auditing",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "start": "npm install && vite --port 3000",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "test:performance": "node tests/performance/lighthouse-articles.test.js && node tests/performance/lighthouse-detail.test.js",
+    "test:all": "start-server-and-test preview http://localhost:4173 test:performance",
+    "setup:and:test": "npm install && npm run build && npm run test:all"
+  },
+  "dependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-router-dom": "^7.17.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^10.3.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.6.0",
+    "lighthouse": "^13.3.0",
+    "puppeteer": "^25.1.0",
+    "start-server-and-test": "^3.0.8",
+    "vite": "^8.0.12"
+  }
+}
